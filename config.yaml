@@ -307,9 +307,9 @@ params:
 
     - title: 会记忆的四足机器人：基于记忆增强 π0.5 的移动操作
       title_en: "A Quadruped That Remembers: Memory-Augmented π0.5"
-      content: 为 π0.5 模型加入记忆，让带机械臂的 Go2 四足机器人能根据已经看不见的信息做决定。真机数据用自己搭建的 VR 遥操作系统采集。
-      content_en: "Added memory to the π0.5 robot model so a Go2 quadruped with an arm can act on things it can no longer see. Real-robot data was collected with my own VR teleoperation system."
-      image: /images/projects/memory_pi05/teleop_thirdperson_card_4x.mp4
+      content: 为 π0.5 模型加入记忆，让带机械臂的 Go2 四足机器人能根据已经看不见的信息做决定。用真机遥操作和仿真演示训练，两个真机任务成功 6/8 和 6/10，原版 π0.5 为 1/10 和 2/11。
+      content_en: "Added memory to the π0.5 robot model so a Go2 quadruped with an arm can act on things it can no longer see. Trained on real teleoperation and simulated demos; 6/8 and 6/10 on two real-robot tasks, vs 1/10 and 2/11 for the original π0.5."
+      image: /images/projects/memory_pi05/v6c_real_robot_results_4x.mp4
       featured:
         name: 查看详情
         name_en: "View Details"
@@ -320,9 +320,9 @@ params:
         - "Mobile Manipulation"
         - "Teleoperation"
       links:
-        - icon: fa-solid fa-file-lines
-          name: "RMBench"
-          url: https://arxiv.org/abs/2603.01229
+        - icon: fab fa-github
+          name: "Github"
+          url: https://github.com/Zhu-Chenyu/openpi/tree/chenyu/mobilebench-v1.11/docs/mobilebench
 
     - title: 双臂人形机器人货架拣选 · WBCD 2026 美国赛区亚军 · 最佳创意末端执行器奖
       title_en: "Bimanual Humanoid Shelf-Picking · WBCD 2026 US Region 2nd Place · Best Creative End-Effector Award"
